@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07090e" />
+  <title>Khaled — Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <a class="brand" href="#home" aria-label="Khaled home">K<span>.</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="#home">Home <i>01</i></a>
+      <a href="#about">About <i>02</i></a>
+      <a href="#work">Social designs <i>03</i></a>
+      <a href="#skills">Skills <i>03</i></a>
+      <a href="#contact">Contact <i>04</i></a>
+    </nav>
+    <div class="utility-controls"><button class="utility-btn" id="themeToggle" type="button" aria-label="Switch to light mode" title="Light mode">☼ <span>LIGHT</span></button></div>
+    <a class="availability" href="#contact"><span class="status-dot"></span> Available for projects</a>
+    <button class="menu-toggle" aria-label="Toggle navigation"><span></span><span></span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-topline"><span>INDEPENDENT GRAPHIC DESIGNER</span><span>BASED IN EGYPT <b>✳</b> WORKING WORLDWIDE</span></div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> VISUAL THINKER / DIGITAL MAKER</p>
+          <h1>GRAPHIC<br><span class="blue-word">DESIGN<span class="period">.</span></span></h1>
+          <p class="profession-label"><span></span> GRAPHIC DESIGNER</p>
+          <p class="intro">I’m Khaled — a graphic designer creating bold visuals, thoughtful layouts, and memorable brand experiences.</p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#work">Explore my work <span>↗</span></a>
+            <a class="text-link" href="mailto:hello@example.com">Let’s talk <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="portrait-stage" id="portraitStage" aria-label="Portrait area">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="crosshair crosshair-top">✳</div><div class="crosshair crosshair-bottom">+</div>
+          <div class="portrait-glow"></div>
+          <div class="portrait-frame">
+            <!-- Put your transparent PNG photo at assets/khaled.png -->
+            <img src="assets/MyImg.jpeg" alt="Khaled portrait" onerror="this.style.display='none'; document.querySelector('.photo-placeholder').style.display='grid';" />
+            <div class="photo-placeholder"><span class="placeholder-icon">＋</span><strong>YOUR PORTRAIT</strong><small>ADD assets/khaled.png</small></div>
+          </div>
+          <div class="floating-tag tag-top"><span>DESIGN</span><b>IS</b><span>EVERYTHING</span></div>
+          <div class="floating-tag tag-bottom"><span class="tag-dot"></span> CREATIVITY IN MOTION</div>
+          <div class="side-index">FIG. 001 <span>—</span> THE CREATIVE MIND</div>
+        </div>
+      </div>
+
+      <div class="hero-bottomline">
+        <div class="scroll-cue"><span class="scroll-wheel"></span> SCROLL TO EXPLORE</div>
+        <div class="services"><span>BRANDING</span><b>✳</b><span>SOCIAL MEDIA</span><b>✳</b><span>ART DIRECTION</span></div>
+        <div class="year-mark">PORTFOLIO <strong>’27</strong></div>
+      </div>
+      <div class="vertical-label">CREATIVE PORTFOLIO <span>2027</span></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-kicker"><span>01 / ABOUT ME</span><span>THE PERSON BEHIND THE PIXELS</span></div>
+      <div class="about-grid">
+        <div class="about-heading"><p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE INTRODUCTION</p><h2>DESIGN IS<br><em>MY LANGUAGE.</em></h2><div class="experience-stamp"><strong>04</strong><span>YEARS OF<br>EXPERIENCE</span></div></div>
+        <div class="about-copy"><span class="about-accent">HELLO, I'M KHALED.</span>
+          <p>I’m a graphic designer with <strong>4 years of experience</strong>, turning ideas into visuals that help brands stand out and connect with people.</p>
+          <p>Over the years, I’ve worked across a variety of industries, creating designs for <strong>restaurants, medical laboratories, hotels, tourism companies, and real estate businesses</strong>. I’ve created property promotion visuals as well as campaigns for different products and services. Every field has its own story — and I enjoy finding the right visual language to tell it.</p>
+          <p class="about-note">Different industries. Different stories. One goal: <em>make every design matter.</em></p>
+          <a class="about-link" href="#work">TAKE A LOOK AT MY WORK <span>↘</span></a>
+        </div>
+      </div>
+      <div class="industry-strip"><span>INDUSTRIES I’VE WORKED WITH</span><div><b>01</b> RESTAURANTS</div><div><b>02</b> MEDICAL LABS</div><div><b>03</b> HOTELS</div><div><b>04</b> TOURISM</div><div><b>05</b> REAL ESTATE</div></div>
+    </section>
+
+    <section class="portfolio-section" id="work">
+      <div class="section-kicker"><span>02 / SELECTED WORK</span><span>A COLLECTION OF SOCIAL MEDIA DESIGNS</span></div>
+      <div class="portfolio-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> VISUAL STORIES & CAMPAIGNS</p><h2>SELECTED<br><em>PROJECTS.</em></h2></div><p class="portfolio-intro">A selection of visuals across food, travel, real estate, and technology — created to capture attention and give every brand its own look. Select any project to view it in detail.</p></div>
+      <div class="work-grid">
+        <article class="work-card"><button class="work-image work-image-wide" type="button" data-full="assets/social-01.jpg" data-title="Travel Campaign" aria-label="View Travel Campaign design"><img src="assets/social-01.jpg" alt="Travel campaign — Pack Your Dreams" loading="lazy" decoding="async"><span class="work-number">01 / 06</span><span class="image-open-hint">VIEW PROJECT <b>↗</b></span></button><div class="work-meta"><div><h3>Travel Campaign</h3><p>TRAVEL & TOURISM</p></div><span>↗</span></div></article>
+        <article class="work-card"><button class="work-image work-image-square" type="button" data-full="assets/social-02.jpeg" data-title="Restaurant Campaign" aria-label="View Restaurant Campaign design"><img src="assets/social-02.jpeg" alt="Restaurant burger campaign" loading="lazy" decoding="async"><span class="work-number">02 / 06</span><span class="image-open-hint">VIEW PROJECT <b>↗</b></span></button><div class="work-meta"><div><h3>Restaurant Campaign</h3><p>FOOD & BEVERAGE</p></div><span>↗</span></div></article>
+        <article class="work-card"><button class="work-image work-image-square" type="button" data-full="assets/social-03.jpg" data-title="Business Service Promotion" aria-label="View Business Service Promotion design"><img src="assets/social-03.jpg" alt="Business service and contact promotion" loading="lazy" decoding="async"><span class="work-number">03 / 06</span><span class="image-open-hint">VIEW PROJECT <b>↗</b></span></button><div class="work-meta"><div><h3>Service Promotion</h3><p>BUSINESS & SERVICES</p></div><span>↗</span></div></article>
+        <article class="work-card"><button class="work-image work-image-portrait" type="button" data-full="assets/social-04.jpg" data-title="Coffee Shop Promotion" aria-label="View Coffee Shop Promotion design"><img src="assets/social-04.jpg" alt="Coffee shop promotional design" loading="lazy" decoding="async"><span class="work-number">04 / 06</span><span class="image-open-hint">VIEW PROJECT <b>↗</b></span></button><div class="work-meta"><div><h3>Coffee Shop Promotion</h3><p>FOOD & BEVERAGE</p></div><span>↗</span></div></article>
+        <article class="work-card"><button class="work-image work-image-tall" type="button" data-full="assets/social-05.jpg" data-title="Real Estate Campaign" aria-label="View Real Estate Campaign design"><img src="assets/social-05.jpg" alt="Real estate property promotion design" loading="lazy" decoding="async"><span class="work-number">05 / 06</span><span class="image-open-hint">VIEW PROJECT <b>↗</b></span></button><div class="work-meta"><div><h3>Real Estate Campaign</h3><p>REAL ESTATE</p></div><span>↗</span></div></article>
+        <article class="work-card"><button class="work-image work-image-tall" type="button" data-full="assets/social-06.png" data-title="Smart Home Campaign" aria-label="View Smart Home Campaign design"><img src="assets/social-06.png" alt="Smart home technology promotional design" loading="lazy" decoding="async"><span class="work-number">06 / 06</span><span class="image-open-hint">VIEW PROJECT <b>↗</b></span></button><div class="work-meta"><div><h3>Smart Home Campaign</h3><p>TECHNOLOGY</p></div><span>↗</span></div></article>
+      </div><div class="portfolio-footer"><span>MORE PROJECTS COMING SOON</span><span>DESIGNED WITH INTENTION <b>✳</b></span></div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <div class="section-kicker"><span>03 / SKILLS</span><span>TOOLS I WORK WITH</span></div>
+      <div class="section-kicker"><span>05 / SKILLS</span><span>TOOLS I CREATE WITH</span></div>
+      <div class="skills-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> MY CREATIVE TOOLKIT</p><h2>DESIGN<br><em>TOOLS.</em></h2></div>
+        <p class="skills-intro">The tools behind the ideas — bringing concepts to life through visual design, precision, and creativity.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-index">01 / ADOBE</span><div class="skill-mark photoshop-mark">Ps</div><h3>Adobe Photoshop</h3><p>Image editing & digital design</p><span class="skill-line"></span></article>
+        <article class="skill-card"><span class="skill-index">02 / ADOBE</span><div class="skill-mark illustrator-mark">Ai</div><h3>Adobe Illustrator</h3><p>Vector graphics & illustration</p><span class="skill-line"></span></article>
+        <article class="skill-card"><span class="skill-index">03 / ADOBE</span><div class="skill-mark indesign-mark">Id</div><h3>Adobe InDesign</h3><p>Layouts & editorial design</p><span class="skill-line"></span></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-kicker"><span>04 / CONTACT</span><span>HAVE A PROJECT IN MIND?</span></div>
+      <div class="contact-main">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LET'S CREATE SOMETHING</p>
+        <h2>LET'S WORK<br><em>TOGETHER.</em></h2>
+        <p class="contact-copy">Have an idea or a project in mind? Get in touch and let's turn it into something memorable.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="https://wa.me/201121920713" target="_blank" rel="noopener"><span class="contact-icon">WA</span><span><small>CHAT ON</small><strong>WhatsApp</strong></span><b>↗</b></a>
+          <a class="contact-link" href="https://facebook.com/your-page" target="_blank" rel="noopener"><span class="contact-icon">f</span><span><small>FOLLOW / MESSAGE</small><strong>Facebook</strong></span><b>↗</b></a>
+          <a class="contact-link" href="mailto:hello@example.com"><span class="contact-icon">@</span><span><small>SEND AN</small><strong>Email</strong></span><b>↗</b></a>
+        </div>
+      </div>
+      <div class="contact-footer"><a class="brand" href="#home">K<span>.</span></a><span>GRAPHIC DESIGNER <b>✳</b> PORTFOLIO 2027</span><a href="#home">BACK TO TOP ↑</a></div>
+    </section>
+  </main>
+  <dialog class="project-lightbox" id="projectLightbox" aria-label="Project image preview">
+    <div class="lightbox-toolbar"><span id="lightboxTitle">Project preview</span><button class="lightbox-close" type="button" aria-label="Close image preview">×</button></div>
+    <div class="lightbox-image-wrap"><img id="lightboxImage" src="" alt=""></div>
+    <p class="lightbox-help">PRESS ESC OR CLICK OUTSIDE TO CLOSE</p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
